@@ -1,6 +1,6 @@
 Welcome to the ZhengxianLan.github.io wiki!
 ### nginx
-- 
+- server_name _;
 ```
 server_name _ ;  
 ```
